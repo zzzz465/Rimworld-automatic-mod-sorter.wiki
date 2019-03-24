@@ -3,7 +3,7 @@ wiki's DB will be pulled to git's DB_template.json every week.
 feel free to edit! (of course, check order)
 sorting order
 0~0.99 -> before cores.
-    example : RIMMSLoadUp, BetterLoading ...
+example : RIMMSLoadUp, BetterLoading ...
 
 1 -> Core
 ******
